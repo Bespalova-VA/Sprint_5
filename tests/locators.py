@@ -1,0 +1,36 @@
+from selenium import webdriver 
+
+from selenium.webdriver.common.by import By
+
+BTN_LOGIN_REGISTRATION = (By.XPATH, "//button[text()='Вход и регистрация']")
+BTN_PLACE_AN_AD = (By.XPATH, "//button[text()='Разместить объявление']")
+POPUP_SHELL = (By.CLASS_NAME, "popUp_shell__LuyqR")
+BTN_POST_AD_AUTH_REQUIRED = (By.XPATH, "//div[@class = 'popUp_titleRow__M7tGg']/h1[text()='Чтобы разместить объявление, авторизуйтесь']")
+BTN_NO_ACCOUNT = (By.XPATH, "//button[text()='Нет аккаунта']")
+BTN_LOG_IN = (By.XPATH, "//button[text()='Войти']")
+FIELD_EMAIL = (By.NAME, "email")
+FIELD_PASSWORD = (By.NAME, "password")
+FIELD_SUBMIT_PASSWORD = (By.NAME, "submitPassword")
+BTN_CREATE_ACCOUNT = (By.XPATH, "//button[text()='Создать аккаунт']")
+USER_AVATAR = (By.XPATH, "//button[@class = 'circleSmall']")
+USER_NAME = (By.XPATH, "//h3[@class = 'profileText name']")
+BTN_LOG_OUT = (By.XPATH, "//button[text()='Выйти']")
+NEW_AD = (By.XPATH, "//div[@class = 'createListingPage_createListingPageStyle__U-MJJ']")
+NAME_AD = (By.XPATH, "//div[@class = 'input_inputDefault__UmPK0']/input[@name='name']")
+PRODUCT_DESCRIPTION = (By.XPATH, "//div[@class = 'textarea_inputDefault__KvlMg']/textarea[@name='description']")
+PRICE = (By.XPATH, "//div[@class = 'input_inputDefault__UmPK0']/input[@name='price']")
+DROPDOWN_CATEGORY = (By.XPATH, "//input[@name='category']/following-sibling::button")
+CATEGORY_OPTION_BOOKS = (By.XPATH, "//div[contains(@class, 'dropDownMenu_optionsMobile')]//span[text()='Книги']")
+DROPDOWN_CITY = (By.XPATH, "//input[@name='city']/following-sibling::button")
+CITY_OPTION_NOVOSIBIRSK = (By.XPATH, "//div[contains(@class, 'dropDownMenu_optionsMobile')]//span[text()='Новосибирск']")
+RBTN_CONDITION_USED = (By.XPATH,  "//div[contains(@class, 'radioUnput_shell')]"
+    "[.//input[@name='condition' and @value='Б/У']]"
+    "//div[contains(@class, 'radioUnput_inputRegular')]")
+BTN_PUBLISH = (By.XPATH, "//button[text()='Опубликовать']")
+BLOCK_MY_ADS = (By.XPATH, "//div[contains(@class, 'profilePage')]/h1[text()='Мои объявления']")
+PUBLISH_MY_AD = (By.XPATH,  "//div[contains(@class, 'description')]//h2")
+BTN_APPLY = (By.XPATH, "//button[text()='Применить']")
+ERROR_MESSAGE_EMAIL = (By.XPATH, "//span[text()='Ошибка']") 
+ERROR_RED_EMAIL = (By.XPATH,"//div[contains(@class, 'input_inputError__fLUP9')][.//input[@name='email']]")
+ERROR_RED_PASSWORD = (By.XPATH,"//div[contains(@class, 'input_inputError__fLUP9')][.//input[@name='password']]")
+ERROR_RED_SUBMIT_PASSWORD = (By.XPATH,"//div[contains(@class, 'input_inputError__fLUP9')][.//input[@name='submitPassword']]")
