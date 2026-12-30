@@ -32,9 +32,6 @@ def test_user_login(driver):
     driver.find_element(*FIELD_EMAIL).send_keys(name)
     driver.find_element(*FIELD_PASSWORD).send_keys(password)
     driver.find_element(*BTN_LOG_IN).click()
-
-    user_name = WebDriverWait(driver, 10).until(expected_conditions.visibility_of_element_located(USER_NAME))
-    user_avatar = WebDriverWait(driver, 10).until(expected_conditions.visibility_of_element_located(USER_AVATAR))
-    assert user_avatar.is_displayed()
-    assert user_name.text == "User."
+    assert WebDriverWait(driver, 10).until(expected_conditions.visibility_of_element_located(USER_AVATAR)).is_displayed()
+    assert WebDriverWait(driver, 10).until(expected_conditions.visibility_of_element_located(USER_NAME)).text == "User."
  
