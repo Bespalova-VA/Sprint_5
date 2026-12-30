@@ -28,7 +28,7 @@ RBTN_CONDITION_USED = (By.XPATH,  "//div[contains(@class, 'radioUnput_shell')]"
     "//div[contains(@class, 'radioUnput_inputRegular')]")
 BTN_PUBLISH = (By.XPATH, "//button[text()='Опубликовать']")
 BLOCK_MY_ADS = (By.XPATH, "//div[contains(@class, 'profilePage')]/h1[text()='Мои объявления']")
-PUBLISH_MY_AD = (By.XPATH,  "//div[contains(@class, 'description')]//h2")
+PUBLISH_MY_AD = (By.XPATH,  "//div[@class='card']//div[@class='about']/h2[text()='Книга Алиса в Стране чудес']")
 BTN_APPLY = (By.XPATH, "//button[text()='Применить']")
 ERROR_MESSAGE_EMAIL = (By.XPATH, "//span[text()='Ошибка']") 
 ERROR_RED_EMAIL = (By.XPATH,"//div[contains(@class, 'input_inputError__fLUP9')][.//input[@name='email']]")
